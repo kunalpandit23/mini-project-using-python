@@ -38,7 +38,6 @@ while True:
     if play_again != "yes":
         print("Thanks for playing! ")
         break
-
    
 #    Want a project challenge based on this?
 
